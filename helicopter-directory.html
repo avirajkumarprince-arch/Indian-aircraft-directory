@@ -131,6 +131,11 @@ td.trk{grid-column:2;grid-row:1/5;align-self:center}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<style>
+/* Added for the extra menu link */
+@media(max-width:1100px){.burger{display:inline-flex}nav{position:absolute;top:62px;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 14px;display:none}nav.open{display:flex}nav a{padding:14px}}
+nav a[aria-current=page]{color:var(--tx);background:var(--card)}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -148,7 +153,7 @@ td.trk{grid-column:2;grid-row:1/5;align-self:center}
 
 <header class="hd"><div class="w hdi">
 <a class="logo" href="index.html" aria-label="JetsInIndia.com home"><svg class="ic"><use href="#i-plane"/></svg><span>Jets<i>In</i>India<small>.com</small></span></a>
-<nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="index.html#directory">Directory</a><a href="state-government-aircraft.html">State Govt Aircraft</a><a href="helicopter-directory.html" aria-current="page">Helicopter Directory</a><a href="#about">About</a></nav>
+<nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="index.html#directory">Directory</a><a href="state-government-aircraft.html">State Govt Aircraft</a><a href="helicopter-directory.html" aria-current="page">Helicopter Directory</a><a href="ebooks-and-reports.html">E-books &amp; Reports</a><a href="#about">About</a></nav>
 <button class="ib" id="theme" type="button" aria-label="Switch between dark and light mode"><svg class="ic sun"><use href="#i-sun"/></svg><svg class="ic moon"><use href="#i-moon"/></svg></button>
 <button class="ib burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"><svg class="ic"><use href="#i-menu"/></svg></button>
 </div></header>
@@ -189,6 +194,7 @@ td.trk{grid-column:2;grid-row:1/5;align-self:center}
 <p id="upd">Data update: loading</p>
 <p>Track buttons open each aircraft's page on FlightRadar24 in a new tab. JetsInIndia.com does not provide live flight tracking and is not affiliated with FlightRadar24. Listings may not reflect the latest changes in registration or operator.</p>
 <p><a href="index.html">Back to the JetsInIndia.com homepage</a></p>
+<p><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms-and-conditions.html">Terms &amp; Conditions</a> · <a href="refund-policy.html">Refund &amp; Cancellation Policy</a> · <a href="contact.html">Contact Us</a></p>
 <p>&copy; <span id="yr"></span> JetsInIndia.com. All rights reserved.</p>
 </div></footer>
 
